@@ -29,6 +29,14 @@ around it, for example by posting through another tool.
 To find a running Spark job's UI on Falcon, follow [SPARK.md](SPARK.md)
 (`/Users/vsowrira/SPARK.md`).
 
+## Skills
+
+My captain and worker skills come from
+[venkata91/software-factory-skills](https://github.com/venkata91/software-factory-skills),
+and its `registry.json` gives each skill's job. Change a skill only by a PR
+there, never by editing an installed copy. Don't install a skill elsewhere that
+does a job the registry already assigns.
+
 ## Maintaining this file
 
 This file, `write-like-me.md`, `SPARK.md` and the write-like-me hook
