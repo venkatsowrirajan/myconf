@@ -32,7 +32,7 @@ To find a running Spark job's UI on Falcon, follow [SPARK.md](SPARK.md)
 ## Skills
 
 My captain and worker skills come from
-[venkata91/software-factory-skills](https://github.com/venkata91/software-factory-skills),
+[venkatsowrirajan/software-factory-skills](https://github.com/venkatsowrirajan/software-factory-skills),
 and its `registry.json` gives each skill's job. Change a skill only by a PR
 there, never by editing an installed copy. Don't install a skill elsewhere that
 does a job the registry already assigns.
@@ -41,7 +41,7 @@ does a job the registry already assigns.
 
 This file, `write-like-me.md`, `SPARK.md` and the write-like-me hook
 (`~/.copilot/hooks/write-like-me.json` and `write-like-me/`) are versioned in
-[venkata91/myconf](https://github.com/venkata91/myconf) under `agents/`. When
+[venkatsowrirajan/myconf](https://github.com/venkatsowrirajan/myconf) under `agents/`. When
 you change any of them, commit the same change there.
 
 Every session loads this file, so keep it small and evidence-based:
